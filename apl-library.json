@@ -3,7 +3,7 @@
  "package": "jaguarcrypto",
  "version": "1.0.0",
  "title": "مكتبة jaguarcrypto للغة APL",
- "description": "مكتبة jaguarcrypto للغة APL. كلمات عربية للغة APL تلف حزمة jaguarcrypto.",
+ "description": "تشفير البيانات المتوافق مع JaguarDB بأسماء عربية: إنشاء مفاتيح التشفير وقراءتها.",
  "entry": "jaguarcrypto_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
